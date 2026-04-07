@@ -1,0 +1,80 @@
+{
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "---\n",
+        "Title: \"Bienvenidos a mi sitio Quarto\"\n",
+        "---\n",
+        "\n",
+        "# Dataset\n",
+        "\n",
+        "Vamos a cargar el dataser desde `vega_datasets` :"
+      ],
+      "id": "6279e5b3"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "import altair as alt\n",
+        "from vega_datasets import data"
+      ],
+      "id": "5d4afd73",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "Vamos a usar el dataset de `cars`"
+      ],
+      "id": "4a76d51b"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "cars = data.cars()\n",
+        "cars.head()"
+      ],
+      "id": "93f0fbe8",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "## Visualización Scatterplot\n",
+        "\n",
+        "La visulalización de tipo Scatterplot necesita dos atributos númericos contínuos. En este caso vamos visualizar dos varibales: `Miles_por_Gallon` y `Horspower`"
+      ],
+      "id": "d8e31509"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "alt.Chart(cars).mark_point().encode(\n",
+        "    x='Miles_per_Gallon',\n",
+        "    y='Horsepower'\n",
+        ").interactive()"
+      ],
+      "id": "cee25e8c",
+      "execution_count": null,
+      "outputs": []
+    }
+  ],
+  "metadata": {
+    "kernelspec": {
+      "display_name": "Python 3",
+      "language": "python",
+      "name": "python3"
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 5
+}

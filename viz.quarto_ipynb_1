@@ -1,0 +1,58 @@
+{
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "---\n",
+        "Title: \"Bienvenidos a mi sitio Quarto\"\n",
+        "---\n",
+        "\n",
+        "# Dataset\n",
+        "\n",
+        "Vamos a cargar el dataser desde `vega_datasets` :"
+      ],
+      "id": "52c8111e"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "import altair as alt\n",
+        "from vega_datasets import data"
+      ],
+      "id": "f0d21687",
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "Vamos a usar el dataset de `cars`"
+      ],
+      "id": "8a1db9a1"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "cars = data.cars()\n",
+        "cars.head()"
+      ],
+      "id": "64b49b9d",
+      "execution_count": null,
+      "outputs": []
+    }
+  ],
+  "metadata": {
+    "kernelspec": {
+      "name": "python3",
+      "language": "python",
+      "display_name": "Python 3 (ipykernel)",
+      "path": "c:\\Users\\danie\\Documents\\yachay_visualizacion_analitica\\.venv\\share\\jupyter\\kernels\\python3"
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 5
+}

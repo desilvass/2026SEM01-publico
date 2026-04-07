@@ -1,0 +1,32 @@
+---
+Title: "Bienvenidos a mi sitio Quarto"
+---
+
+# Dataset
+
+Vamos a cargar el dataser desde `vega_datasets` :
+
+```{python}
+import altair as alt
+from vega_datasets import data
+```
+
+Vamos a usar el dataset de `cars`
+
+```{python}
+cars = data.cars()
+cars.head()
+```
+
+## Visualización Scatterplot
+
+La visulalización de tipo Scatterplot necesita dos atributos númericos contínuos. En este caso vamos visualizar dos varibales: `Miles_por_Gallon` y `Horspower`
+
+```{python}
+alt.Chart(cars).mark_point().encode(
+    x='Miles_per_Gallon',
+    y='Horsepower'
+).interactive()
+
+```
+

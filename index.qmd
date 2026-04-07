@@ -1,0 +1,18 @@
+---
+Title: "Bienvenidos a mi sitio Quarto"
+format: 
+    html: 
+        toc: true
+---
+
+# Introducción
+
+# Objetivos
+
+## Objetivo General
+
+## Objetivo Especifico
+
+1. Obj1
+2. Obj1
+3. Obj1
